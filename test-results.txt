@@ -1,0 +1,39 @@
+test_alignment_required (test_audit.AuditTests.test_alignment_required) ... ok
+test_bad_count (test_audit.AuditTests.test_bad_count) ... ok
+test_bad_total (test_audit.AuditTests.test_bad_total) ... ok
+test_bool_identity (test_audit.AuditTests.test_bool_identity) ... ok
+test_branch_destination_change (test_audit.AuditTests.test_branch_destination_change) ... ok
+test_branch_mode_change (test_audit.AuditTests.test_branch_mode_change) ... ok
+test_branch_overlap (test_audit.AuditTests.test_branch_overlap) ... ok
+test_duplicate_arc (test_audit.AuditTests.test_duplicate_arc) ... ok
+test_duplicate_json_key (test_audit.AuditTests.test_duplicate_json_key) ... ok
+test_duplicate_line (test_audit.AuditTests.test_duplicate_line) ... ok
+test_empty_report (test_audit.AuditTests.test_empty_report) ... ok
+test_exact_fraction (test_audit.AuditTests.test_exact_fraction) ... ok
+test_example_regression_despite_gain (test_audit.AuditTests.test_example_regression_despite_gain) ... ok
+test_exclusion_change (test_audit.AuditTests.test_exclusion_change) ... ok
+test_executed_excluded (test_audit.AuditTests.test_executed_excluded) ... ok
+test_file_disappears (test_audit.AuditTests.test_file_disappears) ... ok
+test_format_change (test_audit.AuditTests.test_format_change) ... ok
+test_invalid_branch_source (test_audit.AuditTests.test_invalid_branch_source) ... ok
+test_invalid_branch_zero (test_audit.AuditTests.test_invalid_branch_zero) ... ok
+test_line_identity_change_same_count (test_audit.AuditTests.test_line_identity_change_same_count) ... ok
+test_line_only_with_branch_arrays (test_audit.AuditTests.test_line_only_with_branch_arrays) ... ok
+test_malformed (test_audit.AuditTests.test_malformed) ... ok
+test_missing_arcs (test_audit.AuditTests.test_missing_arcs) ... ok
+test_multi_file_weighted_total (test_audit.AuditTests.test_multi_file_weighted_total) ... ok
+test_no_branch_opportunities (test_audit.AuditTests.test_no_branch_opportunities) ... ok
+test_no_coverage_not_no_data (test_audit.AuditTests.test_no_coverage_not_no_data) ... ok
+test_no_data (test_audit.AuditTests.test_no_data) ... ok
+test_no_loss (test_audit.AuditTests.test_no_loss) ... ok
+test_nonfinite_nan (test_audit.AuditTests.test_nonfinite_nan) ... ok
+test_nonfinite_overflow (test_audit.AuditTests.test_nonfinite_overflow) ... ok
+test_overlap (test_audit.AuditTests.test_overlap) ... ok
+test_oversize (test_audit.AuditTests.test_oversize) ... ok
+test_symlink (test_audit.AuditTests.test_symlink) ... ok
+test_version_change (test_audit.AuditTests.test_version_change) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 3.266s
+
+OK

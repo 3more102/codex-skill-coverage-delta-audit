@@ -1,0 +1,9 @@
+6f5eabfbffb3107afad3902e5d0488a3ba23459d40024f5152a4ed67f26c7b90  ./.agents/skills/coverage-delta-audit/SKILL.md
+48d7bb7470cd0cc3f74ba062b7408ee5ba8588eea052d329d0b4706da99228f0  ./.agents/skills/coverage-delta-audit/scripts/audit.py
+f7637c7eb47ffd592c28a3f3faccd6bb090aef2a50e0049f1e22f96daeb552cc  ./README.md
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./VALIDATION.txt
+9849a51234bc5103e8d8964b15f6e45b8e1d38d4f87007f3f41925b25f9f68d7  ./examples/baseline.json
+426fdf6f41577964f47e112107fa5fcbea1ce52b9b9a8519583119bf2cad5aae  ./examples/candidate.json
+f11dce0e0d1c7f2c6a578f0b3217c33d345b86ccf6b5e90bb29d133eb9a2ffd8  ./examples/report.json
+f570cb35fb7541a89a853bcb0fbd83bc42199d32e3f715662c88edfa8766c7c9  ./test-results.txt
+ad3fb8e39f614a2f73c407cbc4eea5c07cf4dbc4f861516ed08c7fe69aca3650  ./tests/test_audit.py

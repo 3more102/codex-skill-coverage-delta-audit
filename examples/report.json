@@ -1,0 +1,64 @@
+{
+  "alignment": "caller_declared_not_independently_verified",
+  "branch_measured": true,
+  "files": [
+    {
+      "branch": {
+        "baseline_covered": 1,
+        "baseline_percent": "50",
+        "candidate_covered": 1,
+        "candidate_percent": "50",
+        "delta_percentage_points": "0",
+        "opportunities": 2
+      },
+      "file": "example.py",
+      "gained_branches": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "gained_lines": [
+        4,
+        5
+      ],
+      "line": {
+        "baseline_covered": 3,
+        "baseline_percent": "60",
+        "candidate_covered": 4,
+        "candidate_percent": "80",
+        "delta_percentage_points": "20",
+        "opportunities": 5
+      },
+      "lost_branches": [
+        [
+          1,
+          3
+        ]
+      ],
+      "lost_lines": [
+        2
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "regression",
+  "totals": {
+    "branch": {
+      "baseline_covered": 1,
+      "baseline_percent": "50",
+      "candidate_covered": 1,
+      "candidate_percent": "50",
+      "delta_percentage_points": "0",
+      "opportunities": 2
+    },
+    "line": {
+      "baseline_covered": 3,
+      "baseline_percent": "60",
+      "candidate_covered": 4,
+      "candidate_percent": "80",
+      "delta_percentage_points": "20",
+      "opportunities": 5
+    }
+  }
+}
